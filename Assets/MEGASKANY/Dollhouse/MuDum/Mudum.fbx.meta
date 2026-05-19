@@ -1,0 +1,550 @@
+fileFormatVersion: 2
+guid: dc2511a6d07ee114185c5cd2e68491ba
+ModelImporter:
+  serializedVersion: 19301
+  internalIDToNameTable:
+  - first:
+      74: -7289605252358129578
+    second: Mudam Armature|Attack
+  - first:
+      74: -2481877983083370103
+    second: Mudam Armature|Attack V2
+  - first:
+      74: -2718468411540246772
+    second: Mudam Armature|Get Down
+  - first:
+      74: -7473835561319170645
+    second: Mudam Armature|Get Up
+  - first:
+      74: 146613351422777254
+    second: Mudam Armature|Idle
+  - first:
+      74: -8503058659125137050
+    second: Mudam Armature|Tired
+  - first:
+      74: 1414441603676148328
+    second: Mudam Armature|Tpose
+  - first:
+      74: -1402404473058769521
+    second: Mudam Armature|Walk
+  - first:
+      74: 1245511240236123000
+    second: Mudam Armature|Walk V2
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Mudam Armature|Attack
+      takeName: Mudam Armature|Attack
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 59
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Attack V2
+      takeName: Mudam Armature|Attack V2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 59
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Get Down
+      takeName: Mudam Armature|Get Down
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 11
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Get Up
+      takeName: Mudam Armature|Get Up
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 11
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Idle
+      takeName: Mudam Armature|Idle
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 39
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Tired
+      takeName: Mudam Armature|Tired
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 78
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Tpose
+      takeName: Mudam Armature|Tpose
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 19
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Walk
+      takeName: Mudam Armature|Walk
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Mudam Armature|Walk V2
+      takeName: Mudam Armature|Walk V2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 143
+    minBoneWeight: 0.296
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Mudum(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Mudam Armature
+      parentName: Mudum(Clone)
+      position: {x: 0, y: 2.228262, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pelvis 1
+      parentName: Mudam Armature
+      position: {x: -0, y: 3.5815215e-10, z: -0.0021983224}
+      rotation: {x: 0.7071068, y: -4.235165e-22, z: 1.00485916e-14, w: 0.7071068}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: Chest 1
+      parentName: Pelvis 1
+      position: {x: -0, y: 0.008995073, z: 0.000003647357}
+      rotation: {x: -0, y: 1.2404508e-22, z: 5.989428e-22, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Head 1
+      parentName: Chest 1
+      position: {x: -0, y: 0.0074435337, z: -4.4703483e-10}
+      rotation: {x: 1.5e-44, y: -1.2404508e-22, z: -7.2298786e-22, w: 1}
+      scale: {x: 1, y: 1.0000005, z: 1.0000005}
+    - name: Head_end
+      parentName: Head 1
+      position: {x: -0, y: 0.00751845, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Right arm 1
+      parentName: Chest 1
+      position: {x: 0.00457145, y: 0.0049465676, z: 0}
+      rotation: {x: -0.000000059604645, y: -0.00000008940697, z: -0.7071067, w: 0.7071068}
+      scale: {x: 1.0000002, y: 0.9999988, z: 1.0000005}
+    - name: Right forearm 1
+      parentName: Right arm 1
+      position: {x: 8.169414e-10, y: 0.0077119474, z: -2.6077032e-10}
+      rotation: {x: -0, y: -0, z: -5.3290705e-15, w: 1}
+      scale: {x: 0.9999966, y: 0.99999726, z: 0.9999999}
+    - name: Right forearm_end
+      parentName: Right forearm 1
+      position: {x: -0, y: 0.008280816, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Left arm  1
+      parentName: Chest 1
+      position: {x: -0.0042756093, y: 0.004946566, z: -7.4505804e-11}
+      rotation: {x: -0.00000008940697, y: 1.2404521e-22, z: 0.7071068, w: 0.7071067}
+      scale: {x: 1.0000002, y: 0.9999988, z: 1.0000005}
+    - name: Left forearm 1
+      parentName: Left arm  1
+      position: {x: -6.28094e-10, y: 0.007711947, z: 1.862645e-10}
+      rotation: {x: 0.00000006322027, y: -0.00000002107343, z: 2.6645353e-15, w: 1}
+      scale: {x: 0.9999977, y: 0.99999833, z: 1.0000005}
+    - name: Left forearm_end
+      parentName: Left forearm 1
+      position: {x: -0, y: 0.008280817, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Right hip 1
+      parentName: Pelvis 1
+      position: {x: 0.0029968654, y: 0.001587744, z: -0.00000000230968}
+      rotation: {x: 0.70710695, y: -0.000000029802322, z: 0.7071067, w: -0.00000008940696}
+      scale: {x: 1.0000001, y: 1.0000037, z: 1.0000008}
+    - name: Right leg 1
+      parentName: Right hip 1
+      position: {x: -5.5705253e-11, y: 0.008885447, z: -1.517558e-10}
+      rotation: {x: -0, y: -0, z: 3.5527133e-15, w: 1}
+      scale: {x: 1.0000049, y: 1.0000058, z: 1.0000038}
+    - name: Right foot 1
+      parentName: Right leg 1
+      position: {x: -1.2932853e-10, y: 0.010293221, z: 1.9392887e-11}
+      rotation: {x: -0.00000017881392, y: -0.000000029802315, z: -0.7071068, w: 0.70710677}
+      scale: {x: 1.0000061, y: 1.0000069, z: 1.0000061}
+    - name: Right foot_end
+      parentName: Right foot 1
+      position: {x: -0, y: 0.003049443, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Left hip 1
+      parentName: Pelvis 1
+      position: {x: -0.0031545972, y: 0.0015877413, z: -0.0000000021606683}
+      rotation: {x: 0.70710695, y: -0.000000029802322, z: 0.7071067, w: -0.00000008940696}
+      scale: {x: 1.0000001, y: 1.0000037, z: 1.0000008}
+    - name: Left leg 1
+      parentName: Left hip 1
+      position: {x: -6.561173e-11, y: 0.008885446, z: 1.5160069e-10}
+      rotation: {x: -0.000000042146848, y: 5.3290692e-15, z: 0.000000042146855, w: 1}
+      scale: {x: 1.0000044, y: 1.0000054, z: 1.000004}
+    - name: Left foot 1
+      parentName: Left leg 1
+      position: {x: 6.0173516e-10, y: 0.010293222, z: 3.2340658e-10}
+      rotation: {x: -0.0000001490116, y: 1.0442633e-14, z: -0.7071069, w: 0.7071067}
+      scale: {x: 1.0000049, y: 1.0000057, z: 1.0000045}
+    - name: Left foot_end
+      parentName: Left foot 1
+      position: {x: -0, y: 0.003049443, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Right hip
+      parentName: Mudum(Clone)
+      position: {x: 0.31250006, y: 1.59375, z: 0.00000004359779}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Left leg
+      parentName: Mudum(Clone)
+      position: {x: -0.31250006, y: 0.6874994, z: 0.00000019124468}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Right foot
+      parentName: Mudum(Clone)
+      position: {x: 0.3125001, y: 0.09374954, z: 0.12500028}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Right forearm
+      parentName: Mudum(Clone)
+      position: {x: 1.6562502, y: 3.2485018, z: -0.00000022599546}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Right arm
+      parentName: Mudum(Clone)
+      position: {x: 0.8437501, y: 3.2485018, z: -0.00000022599542}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Left forearm
+      parentName: Mudum(Clone)
+      position: {x: -1.6562502, y: 3.2485025, z: -0.00000022599556}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Pelvis
+      parentName: Mudum(Clone)
+      position: {x: -0.000000003687237, y: 2.374251, z: -0.00000008356195}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Chest
+      parentName: Mudum(Clone)
+      position: {x: 0.00000001061402, y: 3.1227531, z: -0.00000020550836}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Left hip
+      parentName: Mudum(Clone)
+      position: {x: -0.31250006, y: 1.59375, z: 0.0000000435978}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Right leg
+      parentName: Mudum(Clone)
+      position: {x: 0.3125001, y: 0.6874994, z: 0.00000019124468}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Left foot
+      parentName: Mudum(Clone)
+      position: {x: -0.31250006, y: 0.09374954, z: 0.12500028}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: 'Left arm '
+      parentName: Mudum(Clone)
+      position: {x: -0.8437501, y: 3.2485025, z: -0.00000022599555}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    - name: Head
+      parentName: Mudum(Clone)
+      position: {x: 0.000000006743503, y: 3.8735018, z: -0.00000032782086}
+      rotation: {x: 0.7071067, y: 1.0048591e-14, z: -2.1961908e-22, w: 0.7071068}
+      scale: {x: 0.010000001, y: 0.010000001, z: 0.01}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
